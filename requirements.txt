@@ -1,0 +1,19 @@
+# --- Núcleo de IA y LLMs ---
+langchain>=0.3.0
+langchain-openai>=0.2.0
+openai>=1.50.0
+
+# --- Estructura de Datos y Validación ---
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+
+# --- Conectividad y APIs ---
+requests>=2.32.0
+
+# --- Interfaz y Visualización (Para el reporte y la app) ---
+streamlit>=1.38.0
+pandas>=2.2.0
+
+# --- Procesamiento de Audio (Para cuando llegues a la fase de videos) ---
+openai-whisper
+yt-dlp

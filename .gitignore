@@ -1,0 +1,7 @@
+.env
+__pycache__/
+data/temp/
+data/processed/
+*.m4a
+*.mp3
+.DS_Store
