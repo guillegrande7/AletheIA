@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "claim": "El consumo excesivo de azúcar añadido de forma prolongada aumenta el riesgo de desarrollar diabetes tipo 2",
+    "category": "Salud",
+    "ground_truth": "CIERTO",
+    "explanation": "Existe un sólido consenso médico que vincula el consumo elevado de azúcares añadidos y bebidas azucaradas con un incremento en el riesgo de padecer diabetes mellitus tipo 2, debido a la resistencia a la insulina inducida y el aumento de la grasa corporal."
+  },
+  {
+    "id": 2,
+    "claim": "La vacuna de la polio inyectable previene eficazmente la infección por el poliovirus",
+    "category": "Salud",
+    "ground_truth": "CIERTO",
+    "explanation": "La vacuna inactivada contra la polio (IPV) induce inmunidad protectora en el torrente sanguíneo, siendo altamente eficaz en la prevención de la poliomielitis y la parálisis asociada."
+  },
+  {
+    "id": 3,
+    "claim": "Fumar tabaco de forma habitual reduce la probabilidad de desarrollar enfermedades respiratorias crónicas",
+    "category": "Salud",
+    "ground_truth": "FALSO",
+    "explanation": "Fumar tabaco es la causa principal de la enfermedad pulmonar obstructiva crónica (EPOC) y aumenta drásticamente la probabilidad de padecer asma y otras afecciones pulmonares."
+  },
+  {
+    "id": 4,
+    "claim": "El virus de la inmunodeficiencia humana (VIH) se transmite por saludar con la mano a una persona portadora",
+    "category": "Salud",
+    "ground_truth": "FALSO",
+    "explanation": "El VIH no se transmite a través del contacto casual cotidiano como abrazos, apretones de manos o compartir utensilios. Se transmite por fluidos corporales específicos durante relaciones sexuales desprotegidas, transfusiones sanguíneas o de madre a hijo."
+  },
+  {
+    "id": 5,
+    "claim": "La ingestión regular de suplementos de calcio ayuda a mantener la densidad mineral ósea en adultos mayores",
+    "category": "Salud",
+    "ground_truth": "CIERTO",
+    "explanation": "La suplementación con calcio (especialmente combinada con vitamina D) ayuda a ralentizar la pérdida de masa ósea en adultos mayores y previene la osteoporosis."
+  },
+  {
+    "id": 6,
+    "claim": "La ingesta de bebidas alcohólicas durante el embarazo puede causar síndrome alcohólico fetal en el bebé",
+    "category": "Salud",
+    "ground_truth": "CIERTO",
+    "explanation": "El consumo de alcohol durante la gestación cruza la barrera placentaria y puede provocar el síndrome alcohólico fetal, caracterizado por anomalías físicas y daños en el desarrollo cognitivo del niño."
+  },
+  {
+    "id": 7,
+    "claim": "El paracetamol cura de forma definitiva y erradica el virus de la gripe común del organismo",
+    "category": "Salud",
+    "ground_truth": "FALSO",
+    "explanation": "El paracetamol es un analgésico y antipirético que alivia síntomas como el dolor o la fiebre, pero carece de propiedades antivirales y no erradica el virus de la gripe."
+  },
+  {
+    "id": 8,
+    "claim": "La deshidratación severa disminuye el rendimiento físico y puede provocar fallos multiorgánicos graves",
+    "category": "Salud",
+    "ground_truth": "CIERTO",
+    "explanation": "La pérdida grave de agua y electrolitos en el cuerpo reduce la presión arterial y puede provocar un shock hipovolémico, derivando en un fallo multiorgánico y muerte."
+  },
+  {
+    "id": 9,
+    "claim": "Dormir menos de cuatro horas diarias de forma crónica mejora la capacidad cognitiva y la memoria a largo plazo",
+    "category": "Salud",
+    "ground_truth": "FALSO",
+    "explanation": "La privación crónica de sueño afecta negativamente la memoria, la concentración, el razonamiento lógico y la salud mental general, aumentando el riesgo de demencia."
+  },
+  {
+    "id": 10,
+    "claim": "El consumo de grasas trans artificiales aumenta los niveles de colesterol LDL en la sangre",
+    "category": "Salud",
+    "ground_truth": "CIERTO",
+    "explanation": "Las grasas trans aumentan el colesterol LDL (malo) y disminuyen el HDL (bueno), lo que incrementa significativamente el riesgo de padecer enfermedades cardiovasculares."
+  },
+  {
+    "id": 11,
+    "claim": "El agua se compone de dos átomos de hidrógeno y un átomo de oxígeno",
+    "category": "Ciencia",
+    "ground_truth": "CIERTO",
+    "explanation": "La molécula de agua, representada químicamente como H2O, está constituida covalentemente por dos átomos de hidrógeno y uno de oxígeno."
+  },
+  {
+    "id": 12,
+    "claim": "La velocidad del sonido en el aire a temperatura ambiente es superior a la velocidad de la luz en el vacío",
+    "category": "Ciencia",
+    "ground_truth": "FALSO",
+    "explanation": "La velocidad de la luz en el vacío es de aproximadamente 300.000 km/s, mientras que la del sonido en el aire ronda los 343 m/s. La luz es casi un millón de veces más rápida."
+  },
+  {
+    "id": 13,
+    "claim": "El ADN contiene la información genética de los organismos vivos en una estructura de doble hélice",
+    "category": "Ciencia",
+    "ground_truth": "CIERTO",
+    "explanation": "El ácido desoxirribonucleico (ADN) almacena las instrucciones genéticas necesarias para el desarrollo y funcionamiento de los organismos en una estructura helicoidal de doble cadena."
+  },
+  {
+    "id": 14,
+    "claim": "Los dinosaurios no avianos se extinguieron hace aproximadamente 66 millones de años tras el impacto de un asteroide",
+    "category": "Ciencia",
+    "ground_truth": "CIERTO",
+    "explanation": "El límite Cretácico-Paleógeno marca la extinción de los dinosaurios no avianos hace unos 66 millones de años, asociada al impacto del asteroide de Chicxulub en la península de Yucatán."
+  },
+  {
+    "id": 15,
+    "claim": "La gravedad de la Luna es mayor que la gravedad de la Tierra debido a su menor masa",
+    "category": "Ciencia",
+    "ground_truth": "FALSO",
+    "explanation": "La gravedad en la Luna es aproximadamente un sexto (16.6%) de la de la Tierra debido a que la Luna tiene una masa significativamente menor que nuestro planeta."
+  },
+  {
+    "id": 16,
+    "claim": "La fotosíntesis es el proceso por el cual las plantas verdes convierten el agua y el CO2 en oxígeno y glucosa utilizando luz solar",
+    "category": "Ciencia",
+    "ground_truth": "CIERTO",
+    "explanation": "A través de la clorofila, las plantas capturan energía luminosa para transformar el agua y el dióxido de carbono en glucosa y liberar oxígeno como subproducto."
+  },
+  {
+    "id": 17,
+    "claim": "La Vía Láctea es una galaxia con estructura de espiral barrada a la que pertenece nuestro sistema solar",
+    "category": "Ciencia",
+    "ground_truth": "CIERTO",
+    "explanation": "La Vía Láctea es una galaxia espiral que cuenta con una barra central de estrellas, y nuestro Sistema Solar se localiza en uno de sus brazos espirales (Brazo de Orión)."
+  },
+  {
+    "id": 18,
+    "claim": "El helio es un gas noble inflamable que explota de forma espontánea al contacto con el oxígeno ambiental",
+    "category": "Ciencia",
+    "ground_truth": "FALSO",
+    "explanation": "El helio es un gas noble inerte y no inflamable. No reacciona químicamente con el oxígeno ni con otras sustancias en condiciones ordinarias."
+  },
+  {
+    "id": 19,
+    "claim": "Los neutrones son partículas subatómicas localizadas en el núcleo del átomo que carecen de carga eléctrica neta",
+    "category": "Ciencia",
+    "ground_truth": "CIERTO",
+    "explanation": "Los neutrones son nucleones junto con los protones, situados en el núcleo atómico, y poseen una carga eléctrica neutra o nula."
+  },
+  {
+    "id": 20,
+    "claim": "La temperatura del cero absoluto en la escala Celsius equivale a 100 grados sobre cero",
+    "category": "Ciencia",
+    "ground_truth": "FALSO",
+    "explanation": "El cero absoluto (0 Kelvin) corresponde exactamente a -273.15 grados Celsius en la escala centígrada, marcando la mínima temperatura teórica posible."
+  },
+  {
+    "id": 21,
+    "claim": "El Parlamento Europeo es la única institución de la Unión Europea cuyos miembros son elegidos directamente por los ciudadanos",
+    "category": "Política",
+    "ground_truth": "CIERTO",
+    "explanation": "El Parlamento Europeo representa a los ciudadanos de la UE, quienes eligen de forma directa a sus eurodiputados cada cinco años en elecciones de sufragio universal."
+  },
+  {
+    "id": 22,
+    "claim": "La sede principal de la Organización de las Naciones Unidas (ONU) está situada geográficamente en la ciudad de Ginebra, Suiza",
+    "category": "Política",
+    "ground_truth": "FALSO",
+    "explanation": "La sede central y principal de la ONU se localiza en la ciudad de Nueva York, Estados Unidos, aunque Ginebra alberga la segunda oficina más grande."
+  },
+  {
+    "id": 23,
+    "claim": "El mandato presidencial en la República Francesa tiene una duración oficial establecida de cinco años",
+    "category": "Política",
+    "ground_truth": "CIERTO",
+    "explanation": "Desde el referéndum del año 2000 que modificó la Constitución francesa, el mandato presidencial de la Quinta República es de cinco años (quinquenio)."
+  },
+  {
+    "id": 24,
+    "claim": "La Constitución española de 1978 establece una monarquía parlamentaria como forma política del Estado",
+    "category": "Política",
+    "ground_truth": "CIERTO",
+    "explanation": "El artículo 1.3 de la Constitución española señala de forma explícita que 'la forma política del Estado español es la Monarquía parlamentaria'."
+  },
+  {
+    "id": 25,
+    "claim": "El Canciller Federal es el Jefe de Gobierno oficial en la República Federal de Alemania",
+    "category": "Política",
+    "ground_truth": "CIERTO",
+    "explanation": "En Alemania, el Canciller Federal ejerce la función de Jefe de Gobierno y dirige la política ejecutiva del país, mientras que el Presidente ejerce la Jefatura del Estado de forma representativa."
+  },
+  {
+    "id": 26,
+    "claim": "La Carta Magna o Gran Carta fue firmada en Inglaterra en 1215 para limitar el poder del monarca",
+    "category": "Política",
+    "ground_truth": "CIERTO",
+    "explanation": "El rey Juan I de Inglaterra firmó la Carta Magna en junio de 1215 en Runnymede, estableciendo límites al absolutismo monárquico y protegiendo derechos feudales."
+  },
+  {
+    "id": 27,
+    "claim": "La República Italiana es un Estado federal compuesto por cincuenta cantones soberanos e independientes",
+    "category": "Política",
+    "ground_truth": "FALSO",
+    "explanation": "Italia es una república constitucional unitaria dividida en regiones descentralizadas, no un Estado federal. La confederación cantonal es propia de Suiza."
+  },
+  {
+    "id": 28,
+    "claim": "El Tribunal Supremo de los Estados Unidos está compuesto por miembros cuyo cargo es vitalicio por defecto",
+    "category": "Política",
+    "ground_truth": "CIERTO",
+    "explanation": "Los jueces nominados al Tribunal Supremo de EE.UU. ostentan cargos con carácter vitalicio según el Artículo III de la Constitución estadounidense, sirviendo hasta su fallecimiento, jubilación o destitución por juicio político."
+  },
+  {
+    "id": 29,
+    "claim": "El Tratado de Roma de 1957 fue el acuerdo fundacional que creó la Comunidad Económica Europea",
+    "category": "Política",
+    "ground_truth": "CIERTO",
+    "explanation": "Firmado en marzo de 1957, el Tratado de Roma estableció la Comunidad Económica Europea (CEE) y la Comunidad Europea de la Energía Atómica (Euratom)."
+  },
+  {
+    "id": 30,
+    "claim": "La sede del Parlamento español, compuesto por el Congreso y el Senado, se localiza en la ciudad de Barcelona",
+    "category": "Política",
+    "ground_truth": "FALSO",
+    "explanation": "La sede del Congreso de los Diputados y del Senado de España están localizadas en la ciudad de Madrid, capital de España."
+  },
+  {
+    "id": 31,
+    "claim": "La inflación es el aumento generalizado y sostenido de los precios de los bienes y servicios en una economía",
+    "category": "Economía",
+    "ground_truth": "CIERTO",
+    "explanation": "La inflación se define en teoría macroeconómica como el incremento persistente y generalizado del nivel de precios de la cesta de bienes y servicios, reduciendo el poder adquisitivo del dinero."
+  },
+  {
+    "id": 32,
+    "claim": "El producto interior bruto (PIB) mide el valor monetario de todos los bienes y servicios finales producidos en un territorio",
+    "category": "Economía",
+    "ground_truth": "CIERTO",
+    "explanation": "El PIB es el indicador macroeconómico clave que cuantifica el valor total de la producción de bienes y servicios finales generada dentro de las fronteras de un país durante un período de tiempo."
+  },
+  {
+    "id": 33,
+    "claim": "La Reserva Federal (Fed) es el banco central encargado de la política monetaria en Japón",
+    "category": "Economía",
+    "ground_truth": "FALSO",
+    "explanation": "La Reserva Federal (Fed) es el banco central de los Estados Unidos. El banco central de Japón es el Banco de Japón (BOJ)."
+  },
+  {
+    "id": 34,
+    "claim": "El cobro de aranceles es un impuesto aplicado a los bienes importados procedentes de otros países",
+    "category": "Economía",
+    "ground_truth": "CIERTO",
+    "explanation": "Los aranceles son gravámenes o tasas impositivas que cobran las aduanas nacionales sobre las mercancías de origen extranjero que se importan a un país."
+  },
+  {
+    "id": 35,
+    "claim": "El monopolio es una estructura de mercado caracterizada por la existencia de múltiples vendedores compitiendo libremente",
+    "category": "Economía",
+    "ground_truth": "FALSO",
+    "explanation": "El monopolio es una estructura de mercado donde existe un único oferente o vendedor que ejerce un control absoluto sobre el precio y la oferta del bien."
+  },
+  {
+    "id": 36,
+    "claim": "La tasa de desempleo mide el porcentaje de la población activa que se encuentra sin trabajo y buscando activamente empleo",
+    "category": "Economía",
+    "ground_truth": "CIERTO",
+    "explanation": "La tasa de paro o desempleo se calcula dividiendo la población desocupada (que busca activamente trabajo) entre el total de la población activa, expresándolo en porcentaje."
+  },
+  {
+    "id": 37,
+    "claim": "El Fondo Monetario Internacional (FMI) tiene su sede central oficial en la ciudad de Washington D.C.",
+    "category": "Economía",
+    "ground_truth": "CIERTO",
+    "explanation": "El FMI, fundado en la conferencia de Bretton Woods, es un organismo financiero internacional con sede corporativa en Washington D.C., Estados Unidos."
+  },
+  {
+    "id": 38,
+    "claim": "La deflación es la bajada generalizada y prolongada del nivel de precios de bienes y servicios en una economía",
+    "category": "Economía",
+    "ground_truth": "CIERTO",
+    "explanation": "La deflación es la tasa de inflación negativa y se define formalmente como un descenso general y continuado de los precios de consumo."
+  },
+  {
+    "id": 39,
+    "claim": "El patrón oro sigue siendo el sistema monetario internacional vigente por ley para respaldar el valor de todas las monedas del mundo",
+    "category": "Economía",
+    "ground_truth": "FALSO",
+    "explanation": "El patrón oro fue abandonado progresivamente durante el siglo XX, quedando definitivamente abolido a nivel internacional tras la suspensión de la convertibilidad del dólar en 1971. Hoy impera el dinero fíat."
+  },
+  {
+    "id": 40,
+    "claim": "La balanza comercial es la diferencia entre el valor de las exportaciones y las importaciones de un país",
+    "category": "Economía",
+    "ground_truth": "CIERTO",
+    "explanation": "La balanza comercial registra las transacciones de mercancías de un país con el exterior, restando el valor de las importaciones al valor de las exportaciones."
+  },
+  {
+    "id": 41,
+    "claim": "El efecto invernadero es un proceso natural que mantiene la temperatura de la Tierra en niveles aptos para la vida",
+    "category": "Medio Ambiente",
+    "ground_truth": "CIERTO",
+    "explanation": "El efecto invernadero natural retiene parte de la radiación solar en la atmósfera mediante gases como el vapor de agua y el CO2, elevando la temperatura media del planeta de -18°C a unos templados 15°C."
+  },
+  {
+    "id": 42,
+    "claim": "La deforestación a gran escala reduce la capacidad del planeta para absorber dióxido de carbono de la atmósfera",
+    "category": "Medio Ambiente",
+    "ground_truth": "CIERTO",
+    "explanation": "Al talar árboles se reduce la masa vegetal disponible para realizar la fotosíntesis, proceso biológico clave que absorbe CO2 de la atmósfera actuando como sumidero de carbono."
+  },
+  {
+    "id": 43,
+    "claim": "El plástico de un solo uso desechado en la naturaleza tarda menos de cinco días en degradarse por completo",
+    "category": "Medio Ambiente",
+    "ground_truth": "FALSO",
+    "explanation": "Los plásticos derivados del petróleo tardan entre 100 y 500 años en descomponerse físicamente en microplásticos en el medio ambiente, no disolviéndose de forma acelerada."
+  },
+  {
+    "id": 44,
+    "claim": "La lluvia ácida es causada principalmente por las emisiones de dióxido de azufre y óxidos de nitrógeno procedentes de la combustión industrial",
+    "category": "Medio Ambiente",
+    "ground_truth": "CIERTO",
+    "explanation": "Los contaminantes atmosféricos SO2 y NOx reaccionan con el agua y el oxígeno del aire formando ácido sulfúrico y ácido nítrico, que caen con las precipitaciones en forma de lluvia ácida."
+  },
+  {
+    "id": 45,
+    "claim": "El uso de paneles solares fotovoltaicos genera energía eléctrica a partir de la radiación solar",
+    "category": "Medio Ambiente",
+    "ground_truth": "CIERTO",
+    "explanation": "Las células solares de silicio aprovechan el efecto fotovoltaico para absorber fotones de la luz solar y liberar electrones, produciendo una corriente eléctrica directa."
+  },
+  {
+    "id": 46,
+    "claim": "El derretimiento del permafrost ártico libera grandes cantidades de metano, un potente gas de efecto invernadero",
+    "category": "Medio Ambiente",
+    "ground_truth": "CIERTO",
+    "explanation": "El permafrost retiene materia orgánica congelada que, al derretirse por el calentamiento, es descompuesta por microbios liberando metano (CH4) y dióxido de carbono (CO2)."
+  },
+  {
+    "id": 47,
+    "claim": "Las islas de plástico del océano Pacífico están compuestas de materiales orgánicos biodegradables que alimentan a los peces",
+    "category": "Medio Ambiente",
+    "ground_truth": "FALSO",
+    "explanation": "La gran mancha de basura del Pacífico está formada principalmente por microplásticos y fragmentos de polímeros sintéticos no biodegradables que intoxican y matan la fauna marina."
+  },
+  {
+    "id": 48,
+    "claim": "La sobrepesca reduce la biodiversidad marina y agota las poblaciones de peces en los océanos del mundo",
+    "category": "Medio Ambiente",
+    "ground_truth": "CIERTO",
+    "explanation": "La extracción de especies marinas a un ritmo superior al de su reproducción natural altera la cadena trófica, disminuye la diversidad biológica y colapsa caladeros comerciales."
+  },
+  {
+    "id": 49,
+    "claim": "El protocolo de Montreal de 1987 fue un acuerdo internacional diseñado para proteger la capa de ozono",
+    "category": "Medio Ambiente",
+    "ground_truth": "CIERTO",
+    "explanation": "El protocolo de Montreal impuso la reducción y posterior eliminación de las sustancias agotadoras de la capa de ozono, principalmente los clorofluorocarbonos (CFC)."
+  },
+  {
+    "id": 50,
+    "claim": "La energía eólica aprovecha la fuerza de las corrientes marinas profundas para mover turbinas nucleares",
+    "category": "Medio Ambiente",
+    "ground_truth": "FALSO",
+    "explanation": "La energía eólica aprovecha la fuerza del viento (corrientes de aire atmosféricas) para mover las palas de un aerogenerador eléctrico, no teniendo relación con corrientes marinas ni reactores nucleares."
+  }
+]

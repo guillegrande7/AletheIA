@@ -1,7 +1,56 @@
+# Environment & Secrets
 .env
+.env.*
+*.env
+
+# Python Cache & Build
 __pycache__/
-data/temp/
-data/processed/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Project-Specific Ignored Files & Folders
+# Databases and local run logs
+aletheia_db.json
+*/aletheia_db.json
+data/aletheia_db.json
+app/aletheia_db.json
+
+# Audio and media files (downloaded for transcription)
 *.m4a
 *.mp3
-.DS_Store
+*.mp4
+*.wav
+
+# Temp & Processed Data directories
+data/temp/
+data/processed/
+app/data/temp/
+
+# Scratch/Sandbox directory
+scratch/
+
+# Test/Evaluation output artifacts in pruebas/ (keeps datasets and code tracked)
+pruebas/**/*.pdf
+pruebas/*.pdf
+pruebas/**/resultados*.json
+pruebas/resultados*.json
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo

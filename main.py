@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 from src.extractor import extraer_afirmaciones
-from src.transciptor import transcribir_video
+from src.transcriptor import transcribir_video
 from src.checker import FactChecker
 from datetime import datetime
 import json
@@ -40,15 +40,20 @@ def guardar_informe_markdown(texto_original, resultados):
             
     return filepath
 
-def ejecutar_pipeline(input_usuario):
+import asyncio
+from src.llm_connectors.ollama_connector import OllamaConnector
+
+async def ejecutar_pipeline(input_usuario):
     print("\n" + "="*60)
     print("🚀 SISTEMA DE VERIFICACIÓN DE HECHOS (OLLAMA + GOOGLE)")
     print("="*60)
-    
+
+    connector = OllamaConnector(model_name="llama3")
+
     # PASO 0: ¿Es un link de YouTube o es texto?
     if input_usuario.startswith("http"):
-        print("🔗 Detectada URL de YouTube. Iniciando descarga...")
-        texto_para_analizar = transcribir_video(input_usuario)
+        print("🔗 Detectada URL. Iniciando descarga y transcripción...")
+        texto_para_analizar = transcribir_video(input_usuario, connector=connector)
         if not texto_para_analizar:
             return
     else:
@@ -57,7 +62,7 @@ def ejecutar_pipeline(input_usuario):
     # 1. Extracción de Claims
     print("\n📦 PASO 1: Extrayendo hechos verificables...")
     try:
-        claims_data = extraer_afirmaciones(texto_para_analizar)
+        claims_data = extraer_afirmaciones(texto_para_analizar, connector=connector)
     except Exception as e:
         print(f"❌ Error crítico en el Extractor: {e}")
         return
@@ -67,42 +72,34 @@ def ejecutar_pipeline(input_usuario):
         return
 
     print(f"✅ Se han detectado {len(claims_data)} afirmaciones.")
-    
-    # 2. Inicializar el Verificador
-    checker = FactChecker()
+
+    # 2. Inicializar el Verificador con el conector dinámico
+    checker = FactChecker(connector=connector)
     resultados_finales = []
-    
-    # 3. Ciclo de Verificación
+
+    # 3. Ciclo de Verificación (async)
     print("\n🔍 PASO 2: Consultando fuentes y contrastando información...")
     for c in claims_data:
-        evidencias = checker.buscar_en_google(c['text'])
-        
-        # Ahora resultado es un diccionario {"analisis": "...", "urls": [...]}
-        resultado = checker.contrastar_veredicto(c['text'], evidencias)
-        
+        evidencias = await checker.buscar_en_google(c)
+        resultado  = await checker.contrastar_veredicto(c, evidencias)
+
         resultados_finales.append({
-            "claim": c['text'],
-            "category": c['category'],
-            "reason": c['why_verifiable'],
+            "claim":    c["text"],
+            "category": c["category"],
+            "reason":   c["why_verifiable"],
             "veredicto": resultado["analisis"],
-            "fuentes": resultado["urls"]
+            "fuentes":   resultado["urls"],
         })
-    
+
     # 4. Generación de Salidas
     path_reporte = guardar_informe_markdown(texto_para_analizar, resultados_finales)
-    
+
     print("\n" + "="*60)
     print(f"✨ ANÁLISIS FINALIZADO")
     print(f"📂 Informe guardado en: {path_reporte}")
     print("="*60)
 
+
 if __name__ == "__main__":
-    # Prueba con un discurso que mezcle temas variados
-    discurso_test = """
-    La inflación en España ha llegado al 12% este mes según los datos oficiales.""" 
-    '''Además, el consumo de azúcar causa el 90% de los casos de hiperactividad.
-    Por otro lado, se dice que el sol gira alrededor de la tierra.
-    """'''
-    discurso_test = '"La capital de Francia es Madrid. El sol es de color verde."'
-    url_test = "https://www.youtube.com/shorts/xqxfaAMfqQE"
-    ejecutar_pipeline(url_test)
+    discurso_test = "La inflación en España ha llegado al 12% este mes según los datos oficiales."
+    asyncio.run(ejecutar_pipeline(discurso_test))
